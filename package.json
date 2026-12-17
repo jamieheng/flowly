@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "framer-motion": "^15.0.3"
+  }
+}
